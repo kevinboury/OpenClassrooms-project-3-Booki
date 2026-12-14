@@ -1,0 +1,660 @@
+/****** General ***********/
+* {
+    font-family: 'Raleway', sans-serif;
+    margin: 0;
+    padding: 0;
+    /* box-sizing: border-box; */
+}
+
+img {
+    max-width: 660px;
+    max-height: 400px;
+}
+
+:root {
+    --main-color: #0065FC;
+    --main-bg-color: #F2F2F2;
+    --filter-bg-color: #DEEBFF;
+    --button-border-color : #D9D9D9;
+}
+
+.fa-solid {
+    color: var(--main-color);
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    background-color: white;
+}
+.main-container {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 1440px;
+    padding: 0 50px;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+h1 {
+    margin-bottom: 8px;
+    font-size: 22px;
+}
+p{
+    font-size: 16px;
+}
+ul {
+    list-style-type: none;
+    padding-inline-start: 0;
+    margin: 0;
+}
+
+.section-title {
+    margin-bottom: 32px;
+    font-size: 22px;
+}
+.card {
+    background-color: white;
+    border-radius: 20px;
+    padding: 5px;
+    filter: drop-shadow(0px 3px 15px rgba(0, 0, 0, 0.1));
+}
+.card img {
+    object-fit: cover;
+}
+.card-title {
+    font-size: 16px;
+}
+.card-subtitle {
+    font-size: 14px;
+}
+
+.euro {
+    font-weight: 700;
+}
+.neutral-star {
+    color: var(--main-bg-color)
+}
+
+
+/****** Header ******/
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+} 
+header img {
+    width: 61px;
+    object-fit: scale-down;
+    padding: 30px 0;
+}
+.header-menu {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: flex-start;
+
+    width: 350px;
+}
+.header-menu ul {
+    padding-top: 0%;
+}
+.header-menu li {
+    padding-top: 18px;
+    border-top: 2px solid #FFFFFF;
+}
+.header-menu li:hover{
+    border-top: 2px solid var(--main-color);
+    color: var(--main-color);
+}
+
+
+
+/****** Search bar ******/
+
+.search-block {
+    display: flex;
+    width: 377px;
+    height: 49px;
+    justify-content: start;
+    align-items: center;
+
+    border-radius: 15px;
+    margin: 32px 0;
+}
+.search-pin-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 50px;
+    height: 100%;
+    border: none;
+    border-radius: 15px 0 0 15px;
+    
+    background-color: var(--main-bg-color);
+}
+.search-pin-icon i{
+    color: black;
+}
+.search-bar {
+    width: 195px;
+    height: 100%;
+    border: none;
+    padding-left: 10px;
+
+    text-align: left;
+    font-size: 18px;
+    font-weight: bold;
+}
+/* Sur la maquette, le champ est pré-rempli et 100% opaque */
+.search-bar::placeholder {
+    color: rgba(0, 0, 0, 1);
+}
+/* Supprime la black box quand on clique dans le champ */
+.search-bar:focus {
+    outline: none;
+}
+.search-button-label {
+    width: 135px;
+    height: 100%;
+    border: none;
+    border-radius: 0 15px 15px 0;
+    background-color: var(--main-color);
+    
+    color: white;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    
+}
+.search-button-icon {
+    display: none;
+}
+
+/****** Filters ******/
+
+.section-filters {
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+
+    width: 62%;
+    height: 80px;
+}
+.section-filters h2 {
+    font-size: 18px;
+    padding-right: 18px;
+}
+.filters {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+
+    min-width: 800px;
+    height: 50px;
+}
+.filter-button {
+    display: flex;
+    justify-content:center;
+    align-items: center;
+
+    box-sizing: border-box;
+    height: 50px;
+    padding: 0 18px;
+    border: 2px solid var(--button-border-color);
+    border-radius: 25px;
+    background-color: rgba(255, 255, 255, 0);
+
+    font-size: 17px;
+    font-weight: bold;
+
+}
+.filter-button i {
+    padding-right: 15px;
+    color: var(--main-color);
+}
+
+.filter-button:hover {
+    background-color: var(--filter-bg-color);
+}
+
+/****** Infos ******/
+
+.section-info {
+    display: flex;
+    justify-content:start;
+    align-items: center;
+
+    gap: 10px;
+    margin-bottom: 30px;
+}
+.info-icon {
+    display: flex;
+
+    box-sizing: border-box;
+    min-width: 24px;
+    min-height: 24px;
+    border: 1px solid var(--button-border-color);
+    border-radius: 12px;
+}
+.info-icon i {
+    margin:auto;
+    color: var(--main-color);
+}
+
+/****** Hebergements And Populaires ******/
+.hebergements-and-populaires {
+    display: flex;
+    justify-content: space-between;
+
+    width: 100%;
+    height: 615px;
+    margin-bottom: 48px;
+}
+
+.hebergements-and-populaires section {
+    background-color: var(--main-bg-color);
+    border-radius: 20px;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+/****** Hebergements ******/
+#hebergements {
+    width: calc(65%);
+}
+#hebergements h2 {
+    margin-bottom: 25px;
+}
+.hebergements-cards {   
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+
+    width: 100%;
+    height: 460px;
+    margin-bottom: 25px;
+}
+.hebergements-cards a {
+    display: flex;
+    width: calc(31%);
+    height: calc(50% - 20px);
+    border-radius: 20px;
+    margin: 0;
+}
+.hebergements-cards .card {
+    width: 100%;
+}
+.hebergements-cards img {
+    width: 100%;
+    height: 60%;
+    border-radius: 18px 18px 0 0;
+}
+.hebergements-cards .card-content {
+    padding: 4px 8px;
+    border-radius: 20px 20px 0 0;
+}
+.hebergements-cards .card-title{
+    padding-bottom: 4px;
+}
+
+/****** Populaires ******/
+.populaires {
+    width: calc(31%);
+}
+.populaires-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 25px;
+}
+.populaires-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+
+    height: auto;
+}
+.populaires-cards a {
+    width: 100%;
+    height: 146px;
+}
+.populaires-cards .card{
+    display: flex;
+    flex-direction: row;
+
+    width: 100%;
+    height: 100%;    
+}
+.populaires-cards img {
+    box-sizing: border-box;
+    width: 33%;
+    height: 100%;
+    border: 1px solid white;
+    border-radius: 18px 0 0 18px;
+}
+.populaires-cards .card-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    box-sizing: border-box;
+    width: 67%;
+    padding-left: 15px;
+}
+.populaires-cards .card-title {
+    margin-top: 10px;
+    margin-bottom: 4px;
+}
+.populaires-cards .card-subtitle {
+    margin: 0;
+}
+.populaires-cards .card-rating {
+    margin-bottom: 5px;
+}
+
+/****** Activités ******/
+
+#activites {
+    padding: 30px;
+    margin-bottom: 48px;
+}
+.activites-cards {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+
+    box-sizing: border-box;
+    height: 440px;
+    border-radius: 20px;
+}
+.activites-cards a {
+    width: 25%;
+    height: 100%;
+}
+.activites-cards .card {
+    display: flex;
+    flex-direction: column;
+    
+    width: 100%;
+    height: 100%;
+}
+.activites-cards img {
+    width: 100%;
+    height: 86%;
+    border-radius: 18px 18px 0 0;
+}
+.activites-cards .card-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+
+    width: 100%;
+    height: 14%;
+    padding-left: 18px;
+}
+
+
+/****** Footer ******/
+
+footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    
+    background-color: var(--main-bg-color);
+}
+.footer-list {
+    box-sizing: border-box;
+    width: 30%;
+    padding: 15px;
+}
+.footer-list h2 {
+    padding: 8px;
+    font-size: 18px;
+}
+.footer-list ul {
+    font-size: 16px;
+}
+.footer-list li {
+    padding: 8px;
+    font-size: 16px;
+}
+
+
+/* Le code ci-dessous correspond à la version responsive uniquement */
+
+/****** Media queries ******/
+
+
+/* Medium devices (tablets and small windows, less/equal than 1024px) */
+
+@media (max-width: 1024px) {
+    .main-container {
+        padding: 0 45px;
+    }
+    .section-filters {
+        flex-direction: column;
+        justify-content: start;
+        align-items: start;
+
+        min-width: 100%;
+        height: 140px;
+    }
+    .section-filters h2 {
+        margin-bottom: 25px;
+    }
+    .filters {
+        gap: 0.5%;
+
+        min-width: 664px;
+        width: 100%;
+        max-width: 725px;
+    }
+    .filter-button {
+        font-size: 16px;
+    }
+
+    .hebergements-and-populaires {
+        flex-direction: column;
+        height: 930px;
+    }
+
+    #hebergements {
+        width: 100%;
+    }
+    
+    .hebergements-cards a {
+        width: 30%;
+        height: 207px;
+    }
+
+    .populaires {
+        width: 100%;
+        margin-top: 50px;
+    }
+
+    .populaires-cards {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .populaires-cards a {
+        width: 30%;
+    }
+
+    .populaires-cards .card-title {
+        font-size: 14px;
+    }
+
+    .populaires-cards .card-subtitle {
+        font-size: 13px;
+    }
+    .activites-cards {
+        height: 270px;
+    }
+    .activites-cards img {
+        height: 75%;
+    }
+    .activites-cards .card-content {
+        height: 25%;
+    }
+}
+
+/* Small devices (phones, less than 768px) */
+@media (max-width: 767.98px) {
+    .main-container {
+        padding: 0;
+    }
+
+    /** Header **/
+    header {
+        flex-direction: column;
+        margin-bottom: 32px;
+    } 
+    header img {
+        margin: auto;
+    }
+    .header-menu {
+        width: 100%;
+        justify-content: space-between;
+    }
+    .header-menu li {
+        width: 50%;
+        border-top: none;
+        border-bottom: 2px solid #FFFFFF;
+
+        padding-top: 0;
+        padding-bottom: 18px;
+        text-align: center;
+    }
+    .header-menu li:hover{
+        color: var(--main-color);
+        border-top: none;
+        border-bottom: 2px solid var(--main-color);
+    }
+    
+    /** Search section **/
+    .search-section {
+        padding: 0 20px;
+    }
+
+    /** Search bar **/
+
+    .search-block {
+        justify-content: center;
+        width: 100%;
+    }
+    .search-button-label {
+        display: none;        
+    }
+    .search-button-icon {
+        display: inline-block;
+        width: 49px;
+        height: 100%;
+        border: none;
+        border-radius: 15px;
+        background-color: var(--main-color);
+        
+        text-align: center;
+    }
+    .search-button-icon i {
+        color: white;
+    }
+    
+
+    /** Filters **/
+    .section-filters {
+        width: 100%;
+        height: 210px;
+    }
+    .filters {
+        flex-wrap: wrap;
+        gap: 10px;
+
+        min-width: 265px;
+        height: auto;
+    }
+    .filter-button {
+        width: calc(50% - 5px);
+        padding: 0 3px;
+        font-size: 14px;
+    }
+    
+    /** Infos **/
+
+    /** Hébergements **/
+
+    .hebergements-and-populaires {
+        flex-direction: column-reverse;
+        justify-content: start;
+        height: 2020px;
+    }
+    .hebergements-and-populaires section {
+        border-radius: 0;
+    }
+    #hebergements {
+        background-color: white;
+    }
+    .hebergements-cards {
+        flex-direction: column;
+        flex-wrap: nowrap;
+
+        background-color: white;
+    }
+    .hebergements-cards a {
+        width: 100%;
+    }
+
+    .populaires-cards {
+        flex-direction: column;
+    }
+    .populaires-cards a {
+        width: 100%;
+        /* height: 146px; */
+    }
+    .activites-cards {
+        flex-direction: column;
+
+        box-sizing: border-box;
+        height: 845px;
+        border-radius: 20px;
+    }
+    .activites-cards a {
+        width: 100%;
+        height: 200px;
+    }
+    .activites-cards .card {
+        padding: 0;
+    }
+    .activites-cards img {
+        width: 100%;
+        height: 70%;
+        border-radius: 20px 20px 0 0;
+    }
+    .activites-cards .card-content {
+        height: 30%;
+    }
+
+    /** Footer **/
+    footer {
+        flex-direction: column;
+    }
+    
+    .footer-list {
+        width: 100%;
+    }
+}
